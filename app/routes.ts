@@ -1,3 +1,17 @@
-import { type RouteConfig, index } from "@react-router/dev/routes";
+import type { RouteConfig } from "@react-router/dev/routes";
+import { index, layout, route } from "@react-router/dev/routes";
 
-export default [index("routes/home.tsx")] satisfies RouteConfig;
+export default [
+  layout("layouts/sidebar.tsx", [
+    index("routes/home.tsx"),
+    route("reference", "routes/RitualReference.tsx"),
+    route("calculator", "routes/RitualCalculator.tsx"),
+    route("about", "routes/about.tsx"),
+    route("changelog", "routes/changelog.tsx"),
+  ]),
+
+  // can this be the same route but with the buttons being changed under an "if isLoggedIn" condition?
+  //
+  // route("about", "routes/about.tsx"),
+  // route("changelog", "routes/changelog.tsx"),
+] satisfies RouteConfig;

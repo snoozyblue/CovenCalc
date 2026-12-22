@@ -24,6 +24,7 @@ html,
 body {
   height: 100%;
   margin: 0;
+  overflow: hidden;
   line-height: 1.5;
   color: #121212;
 }
@@ -42,9 +43,11 @@ button {
   line-height: 1.5;
   margin: 0;
 }
+
 button {
   color: #3992ff;
   font-weight: 500;
+  width: 90%;
 }
 
 textarea:hover,
@@ -53,6 +56,12 @@ button:hover {
   box-shadow:
     0 0px 1px hsla(0, 0%, 0%, 0.6),
     0 1px 2px hsla(0, 0%, 0%, 0.2);
+}
+
+button:hover {
+  background-color: #3992ff;
+  color: white;
+  cursor: pointer;
 }
 
 button:active {
@@ -106,58 +115,10 @@ body {
   line-height: 1;
 }
 
-#sidebar h1 a {
-  color: #3992ff;
-  text-decoration: none;
-}
-
-#sidebar h1 a:hover {
-  text-decoration: underline;
-}
-
 #sidebar > div {
   align-items: center;
   gap: 0.5rem;
-  /* padding-top: 1rem; */
   border-bottom: 1px solid #e3e3e3;
-}
-
-#sidebar > div form {
-  position: relative;
-}
-
-#sidebar > div form input[type="search"] {
-  box-sizing: border-box;
-  width: 100%;
-  padding-left: 2rem;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' class='h-6 w-6' fill='none' viewBox='0 0 24 24' stroke='%23999' stroke-width='2'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' d='M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z' /%3E%3C/svg%3E");
-  background-repeat: no-repeat;
-  background-position: 0.625rem 0.75rem;
-  background-size: 1rem;
-  position: relative;
-}
-
-#sidebar > div form input[type="search"].loading {
-  background-image: none;
-}
-
-#search-spinner {
-  width: 1rem;
-  height: 1rem;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24'%3E%3Cpath stroke='%23000' strokeLinecap='round' strokeLinejoin='round' strokeWidth='2' d='M20 4v5h-.582m0 0a8.001 8.001 0 00-15.356 2m15.356-2H15M4 20v-5h.581m0 0a8.003 8.003 0 0015.357-2M4.581 15H9' /%3E%3C/svg%3E");
-  animation: spin 1s infinite linear;
-  position: absolute;
-  left: 0.625rem;
-  top: 0.75rem;
-}
-
-@keyframes spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
 }
 
 #sidebar nav {
@@ -167,59 +128,13 @@ body {
   text-align: center;
 }
 
-#sidebar nav a span {
-  float: right;
-  color: #eeb004;
-}
-#sidebar nav a.active span {
-  color: inherit;
-}
-
-i {
-  color: #818181;
-}
-#sidebar nav .active i {
-  color: inherit;
-}
-
 #sidebar nav a {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
+  display: inline-flex;
   overflow: hidden;
   white-space: pre;
   padding: 0.5rem;
   border-radius: 8px;
-  color: inherit;
-  text-decoration: none;
-  gap: 1rem;
-  transition: background-color 100ms;
-}
-
-#sidebar nav a:hover {
-  background: #e3e3e3;
-}
-
-#sidebar nav a.active {
-  background: hsl(224, 98%, 58%);
-  color: white;
-}
-
-#sidebar nav a.pending {
-  animation: progress 2s infinite ease-in-out;
-  animation-delay: 200ms;
-}
-
-@keyframes progress {
-  0% {
-    background: #e3e3e3;
-  }
-  50% {
-    background: hsla(224, 98%, 58%, 0.5);
-  }
-  100% {
-    background: #e3e3e3;
-  }
+  margin-bottom: 8px;
 }
 
 #detail {
@@ -268,15 +183,7 @@ i {
   margin-bottom: 1rem;
 }
 
-#versionDetails {
-  text-align: center;
-  color: gray;
-  font-size: small;
-  line-height: 0.4;
-  padding-bottom: 1rem;
-  margin-top: auto;
-}
-
+/* Tweaks to get the logo and title looking nice. */
 #headerImage {
   position: relative;
   top: 1px;
@@ -288,6 +195,7 @@ i {
   display: flex;
 }
 
+/* Positions the sign in/sign up buttons at the top of the sidebar. */
 #signInButtons {
   display: flex;
   justify-content: center;
@@ -295,6 +203,12 @@ i {
   padding-bottom: 1rem;
 }
 
+/* For the main function buttons on the sidebar. */
+#sidebarMainButtons {
+  padding: 2px 4px;
+}
+
+/* For the email, github, kofi icons near the bottom of the sidebar. */
 #socialIcon {
   position: relative;
   top: 1px;
@@ -303,6 +217,66 @@ i {
   padding: 0px 4px;
 }
 
-#sidebarMainButtons {
-  padding: 2px 4px;
+/* For the bottom of the sidebar that gives the version number and author credits. */
+#versionDetails {
+  text-align: center;
+  color: gray;
+  font-size: small;
+  line-height: 0.4;
+  padding-bottom: 1rem;
+  margin-top: auto;
+}
+
+/* Stylised <Link> elements that appear as buttons. */
+.linkButton {
+  font-size: 1rem;
+  font-family: inherit;
+  display: flex;
+  place-content: center;
+  text-decoration: none;
+  text-align: center;
+  align-items: center;
+  border: none;
+  border-radius: 8px;
+  padding: 0.5rem 0.75rem;
+  box-shadow:
+    0 0px 1px hsla(0, 0%, 0%, 0.2),
+    0 1px 2px hsla(0, 0%, 0%, 0.2);
+  background-color: white;
+  transition: background-color 0.5s;
+  line-height: 1.5;
+  margin: 0;
+  color: #3992ff;
+  font-weight: 500;
+  width: 90%;
+}
+
+.linkButton:hover {
+  box-shadow:
+    0 0px 1px hsla(0, 0%, 0%, 0.6),
+    0 1px 2px hsla(0, 0%, 0%, 0.2);
+  background-color: #3992ff;
+  color: white;
+  cursor: pointer;
+}
+
+.linkButton:active {
+  box-shadow: 0 0px 1px hsla(0, 0%, 0%, 0.4);
+  transform: translateY(1px);
+}
+
+/* This makes sure the main panel is scrollable if the content exceeds the viewport. Place it in a <div> that wraps around the entire element. */
+.mainContent {
+  overflow-y: scroll;
+  max-height: 100vh;
+}
+
+/* Changelog page tweaks, mainly for UL layout. */
+#changelog ul {
+  display: inline-block;
+  margin: 0;
+}
+
+#changelog hr {
+  line-height: 1;
 }

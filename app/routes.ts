@@ -8,6 +8,8 @@ export default [
     route("calculator", "routes/RitualCalculator.tsx"),
     route("about", "routes/about.tsx"),
     route("changelog", "routes/changelog.tsx"),
+    route("sign-in", "routes/SignIn.tsx"),
+    route("sign-up", "routes/AccountManagement.tsx"),
   ]),
 
   // can this be the same route but with the buttons being changed under an "if isLoggedIn" condition?

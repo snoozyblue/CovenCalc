@@ -12,6 +12,7 @@ export default function Home() {
     <>
       <div className="flex place-content-center">
         <h1>Welcome to CovenCalc!</h1>
+        This is very much a work in progress.
       </div>
     </>
   );

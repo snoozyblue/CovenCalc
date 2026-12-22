@@ -3,26 +3,43 @@
 import { Form, Link, NavLink, Outlet } from "react-router";
 import type { Route } from "./+types/sidebar";
 import SiteInfo from "../SiteInfo";
+import moonLogo from "/bluemoon.png";
+
+import {
+  Calculator,
+  NotebookPen,
+  SquareArrowRightExit,
+  UserRoundPlus,
+} from "lucide-react";
 
 export default function SidebarLayout() {
   return (
     <>
       <div id="sidebar">
         <div id="headerTitle">
-          <Link to="home">
-            <img id="headerImage" src="/bluemoon.png" />
+          <Link to="/">
+            <img id="headerImage" src={moonLogo} />
           </Link>
           <h1 id="sidebarTitle">CovenCalc</h1>
         </div>
         <div id="signInButtons">
           {/* these buttons will change if user is signed in. */}
-          <button type="submit">Sign In</button>
-          <button type="submit">Sign Up</button>
+          <Link to="sign-in" className="linkButton">
+            <UserRoundPlus />
+            &nbsp;Sign In
+          </Link>
+          <Link to="sign-up" className="linkButton">
+            <SquareArrowRightExit />
+            &nbsp;Sign Up
+          </Link>
         </div>
         <nav>
-          <Link to="reference">Ritual Reference</Link>
-          <Link to="calculator"></Link>
-          <button type="submit">Coven Calculator</button>
+          <Link to="reference" className="linkButton">
+            <NotebookPen /> Ritual Reference
+          </Link>
+          <Link to="calculator" className="linkButton">
+            <Calculator /> Coven Calculator
+          </Link>
         </nav>
         <div id="versionDetails">
           <div id="socialButtons">
@@ -36,7 +53,7 @@ export default function SidebarLayout() {
               <img id="socialIcon" src="/white - kofi.png" />
             </a>
           </div>
-          <p>Version {SiteInfo("version")} 2026. Created by Ceryl Lake.</p>
+          <p>Version {SiteInfo("version")}. Created by Ceryl Lake.</p>
           <br />
           <Link to="changelog">View Changelog</Link> |{" "}
           <Link to="about">About CovenCalc</Link>

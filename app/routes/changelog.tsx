@@ -10,6 +10,19 @@ export default function Changelog() {
           <hr />
         </header>
         <div id="changelog">
+          <section id="28/12/2026">
+            <h4>28/12/2026 - Version 0.0.4</h4>
+            <p>Updates:</p>
+            <ul>
+              <li>Uploaded project to hosting site to use with parent URL.</li>
+              <li>
+                Deleted relational database hosting for now (it costs a TON!)
+                and will bring this back once user accounts are set up.
+              </li>
+            </ul>
+            <hr />
+          </section>
+          ;
           <section id="22/12/2026">
             <h4>22/12/2026 - Version 0.0.3 Pre-Alpha</h4>
             <p>Updates:</p>

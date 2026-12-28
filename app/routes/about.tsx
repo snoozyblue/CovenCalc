@@ -20,6 +20,9 @@ export default function About() {
         </h4>
         CovenCalc was thought up years ago whilst trying once again to crunch
         the silly maths involved when pretending to be a wizard in a field.
+        <br />
+        This site was made entirely by one exceedingly tired trans girl and
+        features absolutely no AI in any element of its production whatsoever.
       </div>
     </>
   );

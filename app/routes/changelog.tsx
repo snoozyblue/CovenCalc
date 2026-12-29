@@ -10,8 +10,19 @@ export default function Changelog() {
           <hr />
         </header>
         <div id="changelog">
+          <section id="29/12/2026">
+            <h4>29/12/2026 - Version 0.0.5 Pre-Alpha</h4>
+            <p>Updates:</p>
+            <ul>
+              <li>
+                Created list of every ritual using TS Interfaces. Wrote a few
+                lookup functions for searching the array of rituals later.
+              </li>
+            </ul>
+            <hr />
+          </section>
           <section id="28/12/2026">
-            <h4>28/12/2026 - Version 0.0.4</h4>
+            <h4>28/12/2026 - Version 0.0.4 Pre-Alpha</h4>
             <p>Updates:</p>
             <ul>
               <li>Uploaded project to hosting site to use with parent URL.</li>
@@ -22,7 +33,6 @@ export default function Changelog() {
             </ul>
             <hr />
           </section>
-          ;
           <section id="22/12/2026">
             <h4>22/12/2026 - Version 0.0.3 Pre-Alpha</h4>
             <p>Updates:</p>

@@ -1,0 +1,1 @@
+import{o as e,t}from"./jsx-runtime-Cgaq_td7.js";var n=t();function r({}){return[{title:`CovenCalc`}]}var i=e(function(){return(0,n.jsx)(n.Fragment,{children:(0,n.jsxs)(`div`,{className:`flex place-content-center`,children:[(0,n.jsx)(`h1`,{children:`This is the Create Account screen.`}),`This is very much a work in progress.`]})})});export{i as default,r as meta};

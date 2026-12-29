@@ -1,0 +1,1 @@
+function e(e){switch(e){case`version`:return`0.0.5 Pre-Alpha`;case`last_update`:return`29/12/2026`;case`date_created`:return`15/12/2026`;case`date_released`:return`Not Yet!`;default:return}}export{e as t};

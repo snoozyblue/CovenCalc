@@ -134,7 +134,6 @@ body {
   white-space: pre;
   padding: 0.5rem;
   border-radius: 8px;
-  margin-bottom: 8px;
 }
 
 #detail {
@@ -245,7 +244,7 @@ body {
   background-color: white;
   transition: background-color 0.5s;
   line-height: 1.5;
-  margin: 0;
+  margin-bottom: 8px;
   color: #3992ff;
   font-weight: 500;
   width: 90%;
@@ -260,12 +259,17 @@ body {
   cursor: pointer;
 }
 
+.linkButton:hover img {
+  filter: invert();
+}
+
 .linkButton:active {
   box-shadow: 0 0px 1px hsla(0, 0%, 0%, 0.4);
   transform: translateY(1px);
 }
 
-/* This makes sure the main panel is scrollable if the content exceeds the viewport. Place it in a <div> that wraps around the entire element. */
+/* This makes sure the main panel is scrollable if the content exceeds the viewport. 
+Place it in a <div> that wraps around the entire element. */
 .mainContent {
   overflow-y: scroll;
   max-height: 100vh;
@@ -279,4 +283,87 @@ body {
 
 #changelog hr {
   line-height: 1;
+}
+
+/* For the RuneIcon function in SiteInfo. */
+.runeicon img {
+  display: flex;
+  align-items: center;
+  height: 20px;
+  width: 20px;
+}
+
+.runesmall img {
+  display: flex;
+  align-self: center;
+  height: 50px;
+  width: 50px;
+}
+
+.runemedium img {
+  display: flex;
+  align-self: center;
+  height: 100px;
+  width: 100px;
+}
+
+/* for the twin button arrangmement on the reference page. */
+.twinColumns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr;
+  grid-auto-columns: 1fr;
+  gap: 4px 20px;
+  grid-auto-flow: row;
+  grid-template-areas: "leftColumn rightColumn";
+}
+
+.rightColumn {
+  display: grid;
+  justify-items: center;
+  grid-area: rightColumn;
+}
+
+.leftColumn {
+  display: grid;
+  justify-items: center;
+  grid-area: leftColumn;
+}
+
+/* For single ritual display */
+.singleRitual {
+  display: flex;
+}
+
+.sectionTitle {
+  text-align: left;
+}
+
+.midAlign {
+  display: grid;
+  justify-items: center;
+}
+
+/* Sign in form */
+#signInForm {
+  display: block;
+  width: 60%;
+}
+
+#signInForm input {
+  display: block;
+  justify-content: center;
+  text-decoration: none;
+  text-align: left;
+  border: none;
+  border-radius: 8px;
+  padding: 0.5rem 0.75rem;
+  box-shadow:
+    0 0px 1px hsla(0, 0%, 0%, 0.2),
+    0 1px 2px hsla(0, 0%, 0%, 0.2);
+  background-color: white;
+  line-height: 1.5;
+  margin: 8px auto;
+  font-weight: 500;
+  width: 90%;
 }

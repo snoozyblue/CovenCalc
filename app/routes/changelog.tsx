@@ -1,4 +1,17 @@
-import SiteInfo from "../SiteInfo";
+// Name		    	:	changelog.tsx
+// Date Created	:	21/12/2027
+// Author	  		:	Ceryl Lake
+// Purpose:		  :	A page to display all changes and update notes. Also serves as a mark of progress!
+// ------------------------------------------------
+// FUNCTIONS, INTERFACES ETC
+// Changelog();		    Main container for this page's content.
+
+import { SiteInfo } from "~/data/SiteInfo";
+import type { Route } from "./+types/home";
+
+export function meta({}: Route.MetaArgs) {
+  return [{ title: SiteInfo.siteName }];
+}
 
 export default function Changelog() {
   return (
@@ -6,17 +19,77 @@ export default function Changelog() {
       <div id="mainContent">
         <header>
           <h1>CovenCalc Changelog</h1>
-          <h3>Current Version {SiteInfo("version")}</h3>
+          <h3>Current Version {SiteInfo.version}</h3>
           <hr />
         </header>
         <div id="changelog">
+          <section id="01/01/2027">
+            <h4>01/01/2027 - Version 0.0.7 Pre Alpha</h4>
+            <p>Updates:</p>
+            <ul>
+              <li>
+                <b>Happy New Year!</b>
+              </li>
+              <li>
+                Chopped up filteredRituals a bit into different files. The
+                components for displaying search results and single rituals are
+                now in their own individual files; hopefully helps with
+                modularity a bit.
+              </li>
+              <li>
+                Also added a ton of comments to every file, a header to
+                ascertain function and five and general overview of all function
+                purposes, and left a few placeholder comments to describe
+                planned features.
+              </li>
+              <li>
+                Tided up SiteInfo to be more streamlined. Moved enums,
+                interfaces, and anything being used in a global-reference sense
+                into there.
+              </li>
+              <li>
+                Added placeholders for several features to come, including
+                creation/editing/deletion for user profiles and covens.
+              </li>
+              <li>
+                Started work on putting forms in on the Sign in/sign up pages.
+              </li>
+            </ul>
+            <hr />
+          </section>
+          ;
+          <section id="30/12/2026">
+            <h4>30/12/2026 - Version 0.0.6 Pre Alpha</h4>
+            <p>Updates:</p>
+            <ul>
+              <li>Added IDs to ritual database.</li>
+              <li>
+                Added function to display search results in table- not tested
+                yet! So likely not fully working.
+              </li>
+              <li>
+                Added function to display details of a single ritual in html
+                using single-ritual lookup.
+              </li>
+              <li>
+                Tweaked CSS on Ritual Reference page to center buttons properly.
+              </li>
+            </ul>
+            <hr />
+          </section>
+          ;
           <section id="29/12/2026">
             <h4>29/12/2026 - Version 0.0.5 Pre-Alpha</h4>
             <p>Updates:</p>
             <ul>
+              <li>Created list of every ritual using TS Interfaces. </li>
               <li>
-                Created list of every ritual using TS Interfaces. Wrote a few
-                lookup functions for searching the array of rituals later.
+                Wrote a few lookup functions for searching the array of rituals
+                later.
+              </li>
+              <li>
+                Wrote a function to lookup a specific ritual for detailed
+                display later.
               </li>
             </ul>
             <hr />
@@ -42,7 +115,6 @@ export default function Changelog() {
             </ul>
             <hr />
           </section>
-          ;
           <section id="21/12/2026">
             <h4>21/12/2026 - Version 0.0.2 Pre-Alpha</h4>
             <p>Updates:</p>

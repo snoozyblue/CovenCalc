@@ -1,3 +1,11 @@
+// Name			    :	home.tsx
+// Date Created	:	15/12/2027
+// Author			  :	Ceryl Lake
+// Purpose:	    :	landing page for initial navigation to the site.
+// ------------------------------------------------
+// FUNCTIONS, INTERFACES ETC
+// Home();		    : Main homepage component.
+
 import type { Route } from "./+types/home";
 
 export function meta({}: Route.MetaArgs) {
@@ -10,9 +18,10 @@ export function meta({}: Route.MetaArgs) {
 export default function Home() {
   return (
     <>
-      <div className="flex place-content-center">
+      <div>
         <h1>Welcome to CovenCalc!</h1>
         This is very much a work in progress.
+        <hr />
       </div>
     </>
   );

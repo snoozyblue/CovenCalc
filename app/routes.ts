@@ -9,11 +9,10 @@ export default [
     route("about", "routes/about.tsx"),
     route("changelog", "routes/changelog.tsx"),
     route("sign-in", "routes/SignIn.tsx"),
-    route("sign-up", "routes/AccountManagement.tsx"),
+    route("sign-up", "routes/CreateAccount.tsx"),
+    route("displaySingleRitual", "routes/DisplaySingleRitual.tsx"),
+    route("displaySearchResults", "routes/DisplaySearchResults.tsx"),
+    route("profile", "routes/UserProfile.tsx"),
+    route("createcoven", "routes/CreateCoven.tsx"),
   ]),
-
-  // can this be the same route but with the buttons being changed under an "if isLoggedIn" condition?
-  //
-  // route("about", "routes/about.tsx"),
-  // route("changelog", "routes/changelog.tsx"),
 ] satisfies RouteConfig;
